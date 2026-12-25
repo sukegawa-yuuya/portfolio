@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ごみくらべ 詳細 | 助川 祐哉</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="logo">Yuya Sukegawa's portfolio</div>
+            <nav>
+                <ul>
+                    <li><a href="../index.html#profile">PROFILE</a></li>
+                    <li><a href="../index.html#skill">SKILL</a></li>
+                    <li><a href="../index.html#works">WORKS</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="detail-main">
+        <div class="container">
+            <a href="../index.html#works" class="back-btn">← WORKS一覧へ戻る</a>
+
+            <article class="work-detail">
+                <h1 class="detail-title">【チーム開発】ごみ分別・収集日比較Webアプリ「ごみくらべ」</h1>
+
+                <div class="detail-meta">
+                    <p><strong>開発期間：</strong> 2026年10月 ～ 2027年1月</p>
+                    <p><strong>開発人数：</strong> 4名</p>
+                    <p><strong>担当領域：</strong> データ整形、主要機能、Gemini API連携、ロゴ制作、Web公開・環境構築</p>
+                    <p><strong>使用技術：</strong> HTML5 / CSS3 / JavaScript / Node.js / Google Gemini API / JSON / Render</p>
+                    <p><strong>GitHub：</strong> <a href="https://github.com/sukegawa-yuuya/gomikurabe" target="_blank">sukegawa-yuuya/gomikurabe</a></p>
+                    <p><strong>作品URL：</strong> <a href="https://gomikurabe.onrender.com" target="_blank">https://gomikurabe.onrender.com</a></p>
+                </div>
+
+                <div class="detail-notice" style="background-color: #f0f7ff; border-left: 4px solid #007eed; padding: 15px; margin: 20px 0; border-radius: 4px;">
+                    <p style="margin: 0; font-weight: bold; color: #007eed;">⚠️ 初回アクセス時のご注意</p>
+                    <p style="margin: 8px 0 16px 0; font-size: 0.95rem; line-height: 1.5;">
+                        無料サーバー（Render）の仕様上、アクセス時にログ画面（<code>SERVICE WAKING UP...</code> 等の黒い画面）が表示され、アプリが起動するまでに<strong>30秒〜1分ほど</strong>かかる場合がございます。画面が自動で切り替わるまで、そのままお待ちいただけますと幸いです。
+                    </p>
+                </div>
+
+                <div class="detail-images-container" style="display: flex; gap: 20px; margin: 30px 0; flex-wrap: wrap;">
+                    <div class="image-box" style="flex: 1; min-width: 300px; text-align: center;">
+                        <img src="../images/gomi_compare.png" alt="ごみくらべの比較画面" style="width: 100%; border-radius: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border: 1px solid #eee;">
+                        <p style="margin-top: 8px; font-size: 0.9rem; color: #666; font-weight: bold;">【比較画面】引っ越し前後の自治体で分別ルールを比較</p>
+                    </div>
+                    <div class="image-box" style="flex: 1; min-width: 300px; text-align: center;">
+                        <img src="../images/gomi_search.png" alt="ごみくらべの検索画面" style="width: 100%; border-radius: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border: 1px solid #eee;">
+                        <p style="margin-top: 8px; font-size: 0.9rem; color: #666; font-weight: bold;">【検索画面】品目名・写真からごみの分別方法を検索</p>
+                    </div>
+                </div>
+
+                <div class="detail-section">
+                    <h2>作品概要</h2>
+                    <p>引っ越し前後で異なる自治体のごみ分別ルールや収集日を比較し、新しい地域でも迷わずごみを出せるよう支援するWebアプリ「ごみくらべ」です。自治体ごとの分別データを共通のJSON形式に整え、ルールの比較や品目検索、写真によるごみ判定、収集スケジュールの確認などの機能を実装しました。</p>
+                </div>
+
+                <div class="detail-section">
+                    <h2>開発背景とアプリの特徴</h2>
+                    <div class="detail-concept" style="background-color: #fafafa; padding: 20px; border-radius: 6px; border: 1px solid #eee;">
+                        <h3>💡 開発背景</h3>
+                        <p>自治体によってごみの分別区分や収集日、指定袋などのルールが異なり、引っ越した人が新しい地域の情報を一から調べ直す負担があります。前の地域と新しい地域の違いを絞って確認できるようにし、分別に迷った品目も名前や写真から調べられるサービスを目指して開発しました。</p>
+
+                        <h3>✨ 主な特徴</h3>
+                        <ul>
+                            <li><strong>自治体比較：</strong> 引っ越し前後の自治体を選択し、分別区分が異なる品目を一覧で確認できる。</li>
+                            <li><strong>ごみ分別検索：</strong> 品目名から新しい地域での分別方法や、以前の地域との違いを調べられる。</li>
+                            <li><strong>写真によるごみ判定：</strong> 撮影した写真をGemini APIで判定し、品目名と地域ごとの分別情報を確認できる。</li>
+                            <li><strong>ごみ出しルール・スケジュール案内：</strong> 収集曜日や次回収集日、指定袋や粗大ごみの手続きなどを確認できる。</li>
+                            <li><strong>自治体データの拡張性：</strong> 自治体ごとに異なるデータを共通のJSON形式に整え、新たな地域を追加しやすくした。</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="detail-section">
+                    <h2>自治体データ整備 × AI機能の実装における挑戦と解決策</h2>
+
+                    <div class="detail-card">
+                        <h3>① 自治体ごとに異なるデータ形式・分別区分の共通化</h3>
+                        <p>自治体によって分別区分の名称や収集スケジュールのキー、品目名の表記が異なり、そのままでは共通の検索・比較処理で扱えませんでした。自治体ごとの違いを既存機能に個別実装すると、対応地域を増やす際に変更の影響範囲が広がる課題もありました。</p>
+                        <p class="detail-solution"><strong>【解決策】</strong> 自治体ごとのデータパスや区分対応、表示設定を <code>municipalities.js</code> にまとめ、分別区分の判定などを <code>garbage-mapping.js</code> の共通処理に分離。自治体固有の差異を設定とデータで吸収し、共通の検索・比較機能で扱える構成にしました。</p>
+                    </div>
+
+                    <div class="detail-card">
+                        <h3>② 地域ごとに異なる収集区域・曜日表記への対応</h3>
+                        <p>収集日は町名だけでなく、丁目や区域、地区単位で分かれる自治体があります。また、曜日や収集頻度の表記も自治体ごとに異なるため、同じ形式を前提とした処理では収集日を正しく扱えない課題がありました。</p>
+                        <p class="detail-solution"><strong>【解決策】</strong> 町名と丁目・区域を分けて収集スケジュールをJSON化し、同じ町名に複数の区域があるデータも扱えるようにしました。曜日表記の違いを読み取る共通処理を実装し、次回収集日を計算。年末年始など日付を断定できない場合は自治体の案内を確認するよう表示し、データの出典・公式照合日も画面から確認できるようにしました。</p>
+                    </div>
+
+                    <div class="detail-card">
+                        <h3>③ Gemini APIの利用制限・障害時に備えた写真判定</h3>
+                        <p>写真判定は外部のGemini APIに依存するため、モデルの混雑や利用上限、応答遅延などによって判定できない場合があります。APIキーをブラウザに含めずに管理することや、過剰なリクエストを抑えることも必要でした。</p>
+                        <p class="detail-solution"><strong>【対応】</strong> APIキーはサーバー側の環境変数で管理し、モデルが使用できない場合などに別モデルを順に試すフォールバック、判定処理の時間制限、IPアドレス単位の利用回数制限を実装しました。これらはAPIの利用上限を解消するものではありませんが、障害や過剰利用への備えになります。写真判定が使えない場合も、品目検索・自治体比較・収集スケジュールは利用できます。</p>
+                    </div>
+
+                    <div class="detail-card">
+                        <h3>④ 自治体間で名称の異なる品目の照合</h3>
+                        <p>同じ品目でも自治体によって名称が異なる一方、名前の一部が似ているだけの別品目もあります。単純な部分一致では、写真判定の結果をもう一方の自治体の品目と誤って対応づける可能性がありました。</p>
+                        <p class="detail-solution"><strong>【解決策】</strong> 品目名の完全一致、自治体間の対応表 <code>ITEM_ALIASES</code>、括弧を除いた名称の順に照合する仕組みにしました。部分一致による誤対応を避けつつ、名称が異なる品目も適切に比較できるようにしています。</p>
+                    </div>
+                </div>
+
+                <div class="detail-section">
+                    <h2>このプロジェクトを通じて得た学び</h2>
+                    <blockquote class="detail-quote">
+                        自治体ごとに異なるデータ形式や分別ルールを整理し、共通の構造に正規化することで、既存機能への影響を抑えながら対応地域を拡張できることを学びました。また、ブラウザのコンソールから収集日情報を自動抽出する処理を作成し、大量データの整備を効率化するとともに、抽出結果を公式情報と照合して正確性を確かめる重要性を実感しました。<br>
+                        さらに、Gemini APIの利用制限を考慮したモデル切り替えや利用回数制限を実装し、外部サービスに依存する機能では、制約や障害時の影響も見越した設計が必要だと学びました。
+                    </blockquote>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Copyright &copy; Yuya Sukegawa. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
